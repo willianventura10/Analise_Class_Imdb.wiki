@@ -1,0 +1,1 @@
+Dashboard de Análise das Classificações 'IMDB' dos filmes lançados até 2022. Foi utilizada linguagem Python para limpeza e processamento geral dos dados, e o Power Bi para montagem do Dashboard. Os dados foram obtidos através da biblioteca 'imdb-sqlite'. 
